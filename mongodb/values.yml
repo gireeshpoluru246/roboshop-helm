@@ -1,0 +1,6 @@
+statefulset:
+  replicas: 1
+  imageURL: joindevops/mongodb
+  imageVersion: 1.0.0
+  storage: "1Gi"
+  storageClassName: "roboshop-ebs"
