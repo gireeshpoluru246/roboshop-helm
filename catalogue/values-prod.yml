@@ -1,0 +1,2 @@
+configmap:
+  mongoUrl: mongodb://mongodb:27017/catalogue
